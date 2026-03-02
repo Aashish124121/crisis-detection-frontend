@@ -1,0 +1,75 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #1f1f2e, #2a2a40);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.app {
+  background: #ffffff;
+  padding: 40px;
+  width: 90%;
+  max-width: 600px;
+  border-radius: 16px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+h1 {
+  color: #ff3b30;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+textarea {
+  width: 100%;
+  height: 120px;
+  padding: 15px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  outline: none;
+  resize: none;
+  margin-bottom: 20px;
+  transition: 0.3s ease;
+}
+
+textarea:focus {
+  border-color: #ff3b30;
+  box-shadow: 0 0 8px rgba(255, 59, 48, 0.4);
+}
+
+button {
+  background: linear-gradient(135deg, #ff3b30, #ff6b6b);
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  font-size: 16px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-weight: bold;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(255, 59, 48, 0.4);
+}
+
+.status {
+  margin-top: 15px;
+  font-weight: 600;
+  color: #333;
+}
+
+.leaflet-container {
+  border-radius: 12px;
+  margin-top: 20px;
+}
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+}
